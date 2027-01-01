@@ -1,8 +1,8 @@
 import Hero from '@/components/Hero';
-import Marquee from '@/components/Marquee';
 import About from '@/components/About';
 import Prices from '@/components/Prices';
 import InstagramFeed from '@/components/InstagramFeed';
+import Lasting from '@/components/Lasting';
 import Visit from '@/components/Visit';
 import { site, siteUrl } from '@/lib/site';
 import { treatments } from '@/lib/treatments';
@@ -62,10 +62,10 @@ export default function HomePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero subtitle="אם את מחפשת איכות גבוהה, מחיר טוב ומקום שכיף להגיע אליו" />
-      <Marquee />
-      <About />
       <Prices />
       <InstagramFeed />
+      <Lasting />
+      <About />
       <Visit />
     </>
   );

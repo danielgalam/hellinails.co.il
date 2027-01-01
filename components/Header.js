@@ -4,9 +4,9 @@ import { site, whatsappLink } from '@/lib/site';
 import { PhoneIcon, WhatsAppIcon } from '@/components/Icons';
 
 const nav = [
-  { href: '/#about', label: 'עליי' },
   { href: '/#prices', label: 'טיפולים ומחירים' },
   { href: '/#gallery', label: 'גלריה' },
+  { href: '/#about', label: 'עליי' },
   { href: '/#visit', label: 'הגעה' },
 ];
 

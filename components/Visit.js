@@ -6,7 +6,6 @@ export default function Visit() {
     <section className="section visit" id="visit">
       <div className="container visit-inner">
         <div>
-          <p className="section-kicker section-kicker--light">הגעה</p>
           <h2 className="section-title section-title--light">איפה אני נמצאת</h2>
           <a href={site.maps} className="visit-address" target="_blank" rel="noopener noreferrer">
             <PinIcon size={26} />
