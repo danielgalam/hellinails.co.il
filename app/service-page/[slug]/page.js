@@ -34,7 +34,7 @@ export default async function ServicePage({ params }) {
       </div>
       <div className="service-body">
         <div className="service-inner">
-          <h1 className="serif-italic">{s.name}</h1>
+          <h1>{s.name}</h1>
           <div className="service-info">
             <span>{s.duration}</span>
             <span>{s.price}₪</span>
@@ -43,7 +43,7 @@ export default async function ServicePage({ params }) {
             Book Now
           </a>
           <hr />
-          <h2 className="serif-italic">Service Description</h2>
+          <h2>Service Description</h2>
           <p>{s.description}</p>
           <div className="service-gallery">
             <Image src={s.gallery} alt={s.name} fill sizes="232px" />

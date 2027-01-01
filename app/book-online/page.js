@@ -12,7 +12,7 @@ export const metadata = {
 export default function BookOnlinePage() {
   return (
     <div className="panel booking" dir="ltr">
-      <h1 className="serif-italic booking-title">Our Services</h1>
+      <h1 className="booking-title">Our Services</h1>
       <ul className="service-grid">
         {services.map((s) => (
           <li key={s.slug} className="service-card">
@@ -20,7 +20,7 @@ export default function BookOnlinePage() {
               <Image src={s.image} alt="" fill sizes="(max-width: 760px) 100vw, 290px" />
             </Link>
             <div className="service-card-body">
-              <h2 className="serif-italic">
+              <h2>
                 <Link href={`/service-page/${s.slug}`}>{s.name}</Link>
               </h2>
               <hr />

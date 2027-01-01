@@ -1,10 +1,13 @@
 import Script from 'next/script';
-import '@fontsource/alef/400.css';
-import '@fontsource/alef/700.css';
+import '@fontsource/heebo/300.css';
+import '@fontsource/heebo/400.css';
+import '@fontsource/heebo/500.css';
+import '@fontsource/heebo/700.css';
+import '@fontsource/heebo/800.css';
 import './globals.css';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import SocialBar from '@/components/SocialBar';
+import WhatsAppFab from '@/components/WhatsAppFab';
 import { site, siteUrl } from '@/lib/site';
 
 export const metadata = {
@@ -23,7 +26,7 @@ export const metadata = {
 };
 
 export const viewport = {
-  themeColor: '#f4d8d4',
+  themeColor: '#f1f3e8',
 };
 
 export default function RootLayout({ children }) {
@@ -36,7 +39,7 @@ export default function RootLayout({ children }) {
         <Header />
         <main id="main">{children}</main>
         <Footer />
-        <SocialBar />
+        <WhatsAppFab />
         {site.userwayAccount && (
           <Script
             src="https://cdn.userway.org/widget.js"

@@ -45,11 +45,12 @@ Then open http://localhost:3000.
 | Booking services (names, durations, prices, descriptions) | `lib/services.js` |
 | Accessibility statement | `app/accesability/page.js` |
 | Instagram gallery posts | `data/instagram-posts.json` + images in `public/images/instagram/` |
+| Logo files (The Nail Room) | `public/images/brand/` |
 | Colors, fonts, spacing | `app/globals.css` |
 
 ## Differences from the Wix site
 
 - **Booking:** Wix Bookings doesn't exist outside Wix, so each **Book Now** button opens a WhatsApp chat with the service name pre-filled. The members area's **Log In** button also opens WhatsApp.
-- **Instagram feed:** The Wix Instagram widget was replaced by a static gallery of the 39 most recent posts, saved on 13 Nov 2026. It includes **Load More** and a photo viewer. To add new posts, put the images in `public/images/instagram/` and list them in `data/instagram-posts.json`.
+- **Instagram feed:** The Wix Instagram widget was replaced by a static gallery of all 57 posts from [@the.nail.room_byhelli](https://www.instagram.com/the.nail.room_byhelli/), saved on 1 Jan 2027, with **עוד עבודות** (load more) and a photo viewer that links to each post. To add new posts, put the images in `public/images/instagram/` and list them in `data/instagram-posts.json`.
 - **Accessibility widget:** The same UserWay widget (account `ZcTrFRk48i`) is loaded. If UserWay asks you to approve the new domain, add it in your UserWay dashboard.
 - **Mobile:** The Wix site had a separate mobile layout. This site is responsive and follows that mobile layout.

@@ -1,9 +1,9 @@
 import Hero from '@/components/Hero';
+import Marquee from '@/components/Marquee';
 import About from '@/components/About';
-import Address from '@/components/Address';
 import Prices from '@/components/Prices';
-import InstagramHandle from '@/components/InstagramHandle';
 import InstagramFeed from '@/components/InstagramFeed';
+import Visit from '@/components/Visit';
 import { site, siteUrl } from '@/lib/site';
 
 export const metadata = {
@@ -20,10 +20,10 @@ export const metadata = {
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'NailSalon',
-  name: site.name,
+  name: `${site.brand} - ${site.name}`,
   url: siteUrl,
   telephone: site.phoneIntl,
-  image: `${siteUrl}/images/logo.png`,
+  image: `${siteUrl}/images/brand/logo-red.png`,
   priceRange: '₪₪',
   address: {
     '@type': 'PostalAddress',
@@ -39,11 +39,11 @@ export default function HomePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Hero subtitle="אם את מחפשת איכות גבוהה, מחיר טוב ומקום שכיף להגיע אליו" />
+      <Marquee />
       <About />
-      <Address />
       <Prices />
-      <InstagramHandle />
       <InstagramFeed />
+      <Visit />
     </>
   );
 }

@@ -1,3 +1,6 @@
+import { whatsappLink } from '@/lib/site';
+import { ArrowIcon } from '@/components/Icons';
+
 const prices = [
   { name: 'מניקור ג׳ל', price: '₪140' },
   { name: 'מניקור עם מבנה אנטומי', price: '₪150' },
@@ -5,18 +8,30 @@ const prices = [
 
 export default function Prices() {
   return (
-    <section className="prices">
-      <h2 className="prices-title">סוגי טיפולים</h2>
-      <ul className="prices-list">
-        {prices.map((p) => (
-          <li key={p.name}>
-            <span className="prices-name">{p.name}</span>
-            <span className="prices-price" dir="ltr">
-              {p.price}
-            </span>
-          </li>
-        ))}
-      </ul>
+    <section className="section prices" id="prices">
+      <div className="container">
+        <p className="section-kicker">טיפולים ומחירים</p>
+        <h2 className="section-title">סוגי טיפולים</h2>
+        <ul className="price-cards">
+          {prices.map((p) => (
+            <li key={p.name} className="price-card">
+              <h3>{p.name}</h3>
+              <p className="price-card-price" dir="ltr">
+                {p.price}
+              </p>
+              <a
+                href={whatsappLink(`היי חלי, אשמח לקבוע תור ל${p.name}`)}
+                className="price-card-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>לקביעת תור</span>
+                <ArrowIcon size={18} />
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
     </section>
   );
 }

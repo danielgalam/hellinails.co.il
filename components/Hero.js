@@ -1,41 +1,59 @@
 import Image from 'next/image';
 import { site } from '@/lib/site';
+import { InstagramIcon, PinIcon, WhatsAppIcon } from '@/components/Icons';
 
 export default function Hero({ subtitle }) {
   return (
-    <section className="hero">
-      <Image
-        src="/images/hero.png"
-        alt=""
-        fill
-        priority
-        sizes="100vw"
-        className="hero-bg"
-      />
-      <div className="hero-content">
-        <h1 className="hero-title">חלי כהן - ציפורניים</h1>
-        <p className="hero-subtitle">{subtitle}</p>
-        <div className="hero-mobile-image">
+    <section className="hero container">
+      <p className="hero-eyebrow">
+        <Image src="/images/brand/bottle-red.png" alt="" width={71} height={115} className="hero-bottle" />
+        {site.tagline}
+      </p>
+      <h1 className="hero-title">
+        חלי כהן<span className="hero-dash"> - </span>
+        <span className="hero-title-accent">ציפורניים</span>
+      </h1>
+      <p className="hero-subtitle">{subtitle}</p>
+
+      <div className="hero-visual">
+        <div className="hero-arch">
           <Image
-            src="/images/hero-mobile.png"
-            alt=""
-            width={1311}
-            height={360}
+            src="/images/brand/hero-1.jpg"
+            alt="מניקור ג׳ל בגוון ניוד - עבודה של חלי"
+            fill
             priority
-            sizes="100vw"
+            sizes="(max-width: 860px) 80vw, 440px"
           />
         </div>
-        <div className="hero-buttons">
-          <a href={site.whatsapp} className="pill-btn pill-btn--whatsapp" target="_blank" rel="noopener noreferrer">
-            <Image src="/images/icons/whatsapp.png" alt="" width={34} height={34} />
-            <span>שלחי לי הודעה בוואטסאפ</span>
-          </a>
-          <a href={site.instagramDm} className="pill-btn pill-btn--instagram" target="_blank" rel="noopener noreferrer">
-            <Image src="/images/icons/instagram-white.png" alt="" width={29} height={29} />
-            <span>שלחי לי הודעה באינסטגרם</span>
-          </a>
+        <div className="hero-round">
+          <Image src="/images/instagram/post-13.jpg" alt="ג׳ל אדום" fill sizes="(max-width: 860px) 36vw, 190px" />
+        </div>
+        <div className="hero-badge" aria-hidden="true">
+          <Image src="/images/brand/logo-cream.png" alt="" width={774} height={418} />
         </div>
       </div>
+
+      <div className="hero-actions">
+        <a href={site.whatsapp} className="btn btn--red" target="_blank" rel="noopener noreferrer">
+          <WhatsAppIcon size={22} />
+          <span>שלחי לי הודעה בוואטסאפ</span>
+        </a>
+        <a href={site.instagramDm} className="btn btn--outline" target="_blank" rel="noopener noreferrer">
+          <InstagramIcon size={20} />
+          <span>שלחי לי הודעה באינסטגרם</span>
+        </a>
+      </div>
+
+      <ul className="hero-tags" aria-label="טיפולים">
+        {site.services.map((s) => (
+          <li key={s}>{s}</li>
+        ))}
+      </ul>
+
+      <a href={site.maps} className="hero-address" target="_blank" rel="noopener noreferrer">
+        <PinIcon size={18} />
+        <span>{site.area}</span>
+      </a>
     </section>
   );
 }
