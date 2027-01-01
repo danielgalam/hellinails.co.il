@@ -7,7 +7,8 @@ import Visit from '@/components/Visit';
 
 export const metadata = {
   title: 'מבצע | חלי כהן - ציפורניים',
-  alternates: { canonical: '/promo' },
+  // Same content as the home page, so search engines are pointed there.
+  alternates: { canonical: '/' },
   openGraph: { title: 'מבצע | חלי כהן - ציפורניים', url: '/promo' },
 };
 

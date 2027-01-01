@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { site } from '@/lib/site';
+import { site, whatsappLink } from '@/lib/site';
+import { treatments } from '@/lib/treatments';
 import { FacebookIcon, InstagramIcon, WhatsAppIcon } from '@/components/Icons';
 
 export default function Footer() {
@@ -29,12 +30,19 @@ export default function Footer() {
             </a>
           </li>
           <li>
-            <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+            <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
               <WhatsAppIcon size={22} />
             </a>
           </li>
         </ul>
       </div>
+      <nav className="container footer-treatments" aria-label="טיפולים">
+        {treatments.map((t) => (
+          <Link key={t.slug} href={`/treatments/${t.slug}`}>
+            {t.heading}
+          </Link>
+        ))}
+      </nav>
       <div className="container footer-bottom">
         <Link href="/accesability">הצהרת נגישות</Link>
         <span>
