@@ -1,10 +1,10 @@
-import { services } from '@/lib/services';
+import { treatments } from '@/lib/treatments';
 import { siteUrl } from '@/lib/site';
 
 export default function sitemap() {
-  const pages = ['', '/accesability', '/book-online', '/promo'];
   return [
-    ...pages.map((p) => ({ url: `${siteUrl}${p}`, changeFrequency: 'monthly', priority: p === '' ? 1 : 0.6 })),
-    ...services.map((s) => ({ url: `${siteUrl}/service-page/${s.slug}`, changeFrequency: 'monthly', priority: 0.5 })),
+    { url: siteUrl, priority: 1 },
+    ...treatments.map((t) => ({ url: `${siteUrl}/treatments/${t.slug}`, priority: 0.8 })),
+    { url: `${siteUrl}/accesability`, priority: 0.2 },
   ];
 }

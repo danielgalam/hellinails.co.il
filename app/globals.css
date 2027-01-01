@@ -1079,94 +1079,139 @@ button {
   background: var(--red-dark);
 }
 
-/* ---------- Service page ---------- */
+/* ---------- Treatment pages ---------- */
 
-.service-page {
-  max-width: var(--container);
-  margin: 24px auto 96px;
-  padding-inline: 28px;
+.treatment {
+  padding-block: 40px 88px;
 }
 
-.service-cover {
+.treatment-crumbs {
+  color: var(--muted);
+  font-size: 0.92rem;
+  margin-bottom: 28px;
+}
+
+.treatment h1 {
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.treatment-intro {
+  max-width: 620px;
+  margin-top: 16px;
+  font-size: 1.2rem;
+  color: var(--muted);
+}
+
+.treatment-price {
+  margin-block: 20px;
+  font-size: 1.9rem;
+  font-weight: 800;
+  color: var(--red);
+}
+
+.treatment-photos {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-block: 48px;
+}
+
+.treatment-photos p {
+  margin-top: 8px;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.treatment-photo {
   position: relative;
-  height: 380px;
-  border-radius: 28px;
+  aspect-ratio: 4 / 5;
+  border-radius: 16px;
   overflow: hidden;
 }
 
-.service-cover img {
+.treatment-photo img {
   object-fit: cover;
 }
 
-.service-body {
-  position: relative;
-  margin-top: -80px;
+.treatment-text {
+  max-width: 720px;
+  display: grid;
+  gap: 36px;
 }
 
-.service-inner {
-  max-width: 780px;
-  margin: 0 auto;
-  background: var(--paper);
-  border-radius: 28px;
-  padding: 48px 52px;
-  box-shadow: var(--shadow);
-}
-
-.service-inner h1 {
-  font-size: clamp(2rem, 4vw, 2.8rem);
+.treatment-text h2 {
+  font-size: 1.6rem;
   font-weight: 800;
-  line-height: 1.15;
+  margin-bottom: 8px;
 }
 
-.service-info {
-  display: inline-flex;
-  gap: 10px;
-  margin-top: 20px;
-}
-
-.service-info span {
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  padding: 6px 16px;
-  font-weight: 500;
-}
-
-.book-btn--lg {
-  display: flex;
-  width: fit-content;
-  height: 50px;
-  padding: 0 30px;
-  margin-top: 26px;
-}
-
-.service-inner hr {
-  border: 0;
-  border-top: 1px solid var(--line);
-  margin: 32px 0;
-}
-
-.service-inner h2 {
-  font-size: 1.3rem;
+.treatment-text h3 {
+  font-size: 1.1rem;
   font-weight: 700;
-  margin-bottom: 12px;
 }
 
-.service-inner p {
+.treatment-text p {
   color: var(--muted);
   line-height: 1.75;
 }
 
-.service-gallery {
-  position: relative;
-  width: 232px;
-  height: 232px;
-  margin-top: 32px;
-  border-radius: 18px;
-  overflow: hidden;
+.treatment-faq + .treatment-faq {
+  margin-top: 20px;
 }
 
-.service-gallery img {
-  object-fit: cover;
+.treatment-more {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.treatment-more a,
+.price-more a {
+  color: var(--red);
+  font-weight: 600;
+}
+
+.price-card h3 a {
+  text-decoration: none;
+}
+
+.price-card h3 a:hover {
+  color: var(--red);
+}
+
+.price-more {
+  margin-top: 24px;
+}
+
+.visit-hours {
+  display: grid;
+  gap: 4px;
+  margin: 24px 0 0;
+}
+
+.visit-hours div {
+  display: flex;
+  gap: 14px;
+}
+
+.visit-hours dt {
+  min-width: 120px;
+  font-weight: 700;
+}
+
+.visit-hours dd {
+  margin: 0;
+}
+
+.footer-treatments {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 28px;
+  padding-bottom: 28px;
 }
 
 /* ---------- Members ---------- */
@@ -1443,6 +1488,15 @@ button {
 
   .price-cards {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .treatment {
+    padding-block: 24px 64px;
+  }
+
+  .treatment-photos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
   }
 
   .gallery-head {

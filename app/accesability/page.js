@@ -1,10 +1,10 @@
 import { site } from '@/lib/site';
 
 export const metadata = {
-  title: 'חלי כהן - ציפורניים | נווה עמל הרצליה',
-  description: 'עכשיו בחלי ציפורניים במחיר היכרות של ₪80 אני אוהבת להוציא בנות יפות והמטרה שלי היא להפוך אותך ללקוחה מרוצה',
+  title: 'הצהרת נגישות | חלי כהן ציפורניים',
+  description: 'הצהרת הנגישות של אתר חלי כהן ציפורניים, הרצליה, ודרכי פנייה בנושא נגישות.',
   alternates: { canonical: '/accesability' },
-  openGraph: { title: 'חלי כהן - ציפורניים | נווה עמל הרצליה', url: '/accesability' },
+  openGraph: { title: 'הצהרת נגישות | חלי כהן ציפורניים', url: '/accesability' },
 };
 
 export default function AccessibilityPage() {

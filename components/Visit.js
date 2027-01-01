@@ -1,4 +1,4 @@
-import { site } from '@/lib/site';
+import { site, whatsappLink } from '@/lib/site';
 import { FacebookIcon, InstagramIcon, PhoneIcon, PinIcon, WhatsAppIcon } from '@/components/Icons';
 
 export default function Visit() {
@@ -12,10 +12,20 @@ export default function Visit() {
             <PinIcon size={26} />
             <span>{site.address}</span>
           </a>
+          <dl className="visit-hours" aria-label="שעות פעילות">
+            {site.hours.map((h) => (
+              <div key={h.label}>
+                <dt>{h.label}</dt>
+                <dd dir="ltr">
+                  {h.opens} - {h.closes}
+                </dd>
+              </div>
+            ))}
+          </dl>
         </div>
         <ul className="visit-links">
           <li>
-            <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="visit-link">
+            <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="visit-link">
               <WhatsAppIcon size={22} />
               <span>שלחי לי הודעה בוואטסאפ</span>
             </a>

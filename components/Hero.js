@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { site } from '@/lib/site';
+import { site, whatsappLink } from '@/lib/site';
 import { InstagramIcon, PinIcon, WhatsAppIcon } from '@/components/Icons';
 
 export default function Hero({ subtitle }) {
@@ -34,7 +34,7 @@ export default function Hero({ subtitle }) {
       </div>
 
       <div className="hero-actions">
-        <a href={site.whatsapp} className="btn btn--red" target="_blank" rel="noopener noreferrer">
+        <a href={whatsappLink()} className="btn btn--red" target="_blank" rel="noopener noreferrer">
           <WhatsAppIcon size={22} />
           <span>שלחי לי הודעה בוואטסאפ</span>
         </a>
